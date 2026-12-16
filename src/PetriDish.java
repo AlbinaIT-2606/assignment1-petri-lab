@@ -33,7 +33,7 @@ public class PetriDish {
         int before = count;
         for (int i = 0; i < before; i++) slots[i].live();
         int added = 0;
-        for (int i = 0; i < before; i++) {
+        for (int i = 0; i < before && count < slots.length; i++) {
             Microbe daughter = slots[i].divide();
             if (daughter != null && add(daughter)) added++;
         }

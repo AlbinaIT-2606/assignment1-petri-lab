@@ -21,3 +21,4 @@ public class Main {
         System.out.println("Strongest: " + dish.strongest());
         System.out.printf("Average energy: %.1f%n", dish.averageEnergy());
     }
+}
